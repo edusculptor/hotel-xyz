@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XYZ Hotel — Guest Welcome</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f4de81edce9782d4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#242424',
+        'on-primary': '#FFFFFF',
+        'accent': '#B99A65',
+        'on-accent': '#242424',
+        'accent-deep': '#745A2C',
+        'on-accent-deep': '#FFFFFF',
+        'accent-container': '#F5EFE4',
+        'on-accent-container': '#412D02',
+        'surface': '#F8F6F1',
+        'on-surface': '#242424',
+        'surface-container': '#FFFFFF',
+        'on-surface-variant': '#5E5E5B',
+        'surface-container-low': '#F2F1EC',
+        'outline': '#777773',
+        'outline-variant': '#E8E2D8',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'tap-feedback': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'tap-feedback': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'tap-feedback': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:opsz,wght@5..1200,500;5..1200,600&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent-container selection:text-on-accent-container">
+  <div class="min-h-screen w-full flex flex-col items-center justify-between px-page-margin py-gutter-xl">
+    <div class="w-full max-w-md flex flex-col gap-gutter-xl">
+
+      <!-- Header Section -->
+      <header class="flex flex-col items-center text-center pt-gutter-sm pb-gutter-xs gap-gutter-sm">
+        <div class="flex flex-col items-center gap-gutter-xs">
+          <div class="w-10 h-10 rounded-full border border-accent bg-surface-container flex items-center justify-center text-accent-deep" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 20h16"></path>
+              <path d="M6 20V8l6-4 6 4v12"></path>
+              <path d="M10 20v-5a2 2 0 0 1 4 0v5"></path>
+            </svg>
+          </div>
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-accent-deep tracking-widest uppercase">XYZ HOTEL</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-gutter-xs">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Welcome to your stay.</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Everything you need, just one tap away.</p>
+        </div>
+
+        <div class="w-12 h-px bg-accent mt-gutter-xs" aria-hidden="true"></div>
+      </header>
+
+      <!-- Main Action Section -->
+      <main aria-label="Guest concierge actions">
+        <div class="grid grid-cols-1 gap-gutter-md">
+
+          <!-- Card 1: Contact Reception on WhatsApp -->
+          <a href="https://wa.me/15550192834?text=Hello%20XYZ%20Hotel%20Reception%2C%20I%20would%20like%20assistance%20with%20my%20stay." target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-gutter-md w-full rounded-lg bg-surface-container border border-outline-variant p-gutter-lg shadow-sm transition-all duration-state-change ease-state-change hover:border-accent hover:shadow-md active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <div class="flex-shrink-0 w-12 h-12 rounded-md bg-accent-container text-on-accent-container flex items-center justify-center">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.07c-.24.68-1.41 1.3-1.96 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.42-5.21-4.63-.15-.2-1.24-1.65-1.24-3.15s.78-2.24 1.06-2.55c.28-.3.61-.38.81-.38.2 0 .41 0 .59.01.19.01.44-.07.69.53.26.62.88 2.14.96 2.3.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.46.53-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.41-.25.69-.15.28.1 1.77.84 2.08.99.3.15.51.23.58.35.08.13.08.73-.16 1.41z"></path>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Chat with Reception</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">We&#39;re just a message away.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-accent-deep transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5" aria-hidden="true">arrow_forward_ios</span>
+          </a>
+
+          <!-- Card 2: Call Reception -->
+          <a href="tel:+15550192834" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-gutter-md w-full rounded-lg bg-surface-container border border-outline-variant p-gutter-lg shadow-sm transition-all duration-state-change ease-state-change hover:border-accent hover:shadow-md active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <div class="flex-shrink-0 w-12 h-12 rounded-md bg-accent-container text-on-accent-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">call</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Call Reception</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Need assistance? Give us a call.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-accent-deep transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5" aria-hidden="true">arrow_forward_ios</span>
+          </a>
+
+          <!-- Card 3: Order Food -->
+          <a href="https://xyzhotel.com/dining-menu" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-gutter-md w-full rounded-lg bg-surface-container border border-outline-variant p-gutter-lg shadow-sm transition-all duration-state-change ease-state-change hover:border-accent hover:shadow-md active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <div class="flex-shrink-0 w-12 h-12 rounded-md bg-accent-container text-on-accent-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">restaurant</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Order Food</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Explore our menu and order directly.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-accent-deep transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5" aria-hidden="true">arrow_forward_ios</span>
+          </a>
+
+          <!-- Card 4: Connect to Wi-Fi -->
+          <button type="button" id="wifi-trigger" aria-haspopup="dialog" aria-controls="wifi-modal" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-gutter-md w-full text-left rounded-lg bg-surface-container border border-outline-variant p-gutter-lg shadow-sm transition-all duration-state-change ease-state-change hover:border-accent hover:shadow-md active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <div class="flex-shrink-0 w-12 h-12 rounded-md bg-accent-container text-on-accent-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">wifi</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Wi-Fi Access</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Get connected with our complimentary Wi-Fi.</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-accent-deep transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5" aria-hidden="true">arrow_forward_ios</span>
+          </button>
+
+        </div>
+      </main>
+
+      <!-- Social Media Section -->
+      <section aria-labelledby="social-heading" class="flex flex-col items-center text-center gap-gutter-md pt-gutter-sm">
+        <h2 id="social-heading" data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase tracking-widest">Stay Connected</h2>
+
+        <div class="flex items-center justify-center gap-gutter-md">
+          <!-- Instagram -->
+          <a href="https://instagram.com/xyzhotel" target="_blank" rel="noopener noreferrer" aria-label="XYZ Hotel on Instagram" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline-variant text-on-surface transition-all duration-state-change ease-state-change hover:border-accent hover:text-accent-deep active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+          </a>
+
+          <!-- Google Reviews -->
+          <a href="https://g.page/r/xyzhotel/review" target="_blank" rel="noopener noreferrer" aria-label="XYZ Hotel on Google Reviews" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline-variant text-on-surface transition-all duration-state-change ease-state-change hover:border-accent hover:text-accent-deep active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </a>
+
+          <!-- Facebook -->
+          <a href="https://facebook.com/xyzhotel" target="_blank" rel="noopener noreferrer" aria-label="XYZ Hotel on Facebook" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline-variant text-on-surface transition-all duration-state-change ease-state-change hover:border-accent hover:text-accent-deep active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+        </div>
+
+        <a href="https://instagram.com/xyzhotel" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-accent-deep hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm px-gutter-xs">
+          <span data-design-text-token="body-sm">Follow us and share your experience.</span>
+        </a>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="w-full max-w-md pt-gutter-xl pb-gutter-xs mt-gutter-lg border-t border-outline-variant flex flex-col items-center text-center gap-gutter-xs">
+      <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Thank you for choosing XYZ Hotel.</p>
+      <p data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">© 2026 XYZ Hotel. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Wi-Fi Details Modal -->
+  <div id="wifi-modal" role="dialog" aria-modal="true" aria-labelledby="wifi-modal-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-page-margin bg-primary/40">
+    <div class="w-full max-w-sm rounded-xl bg-surface-container border border-outline-variant p-gutter-xl shadow-lg flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="flex-shrink-0 w-11 h-11 rounded-md bg-accent-container text-on-accent-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">wifi</span>
+          </div>
+          <div>
+            <h2 id="wifi-modal-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Complimentary Wi-Fi</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">High-speed guest network</p>
+          </div>
+        </div>
+        <button type="button" id="wifi-close" aria-label="Close Wi-Fi details" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container border border-outline-variant text-on-surface-variant transition-colors duration-state-change ease-state-change hover:border-accent hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-md">Network Name (SSID)</span>
+          <span id="wifi-ssid" class="font-title text-title-md text-on-surface select-all" data-design-text-token="title-md">XYZ_Hotel_Guest</span>
+        </div>
+
+        <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-md">Password</span>
+          <span id="wifi-password" class="font-title text-title-md text-on-surface select-all tabular-nums" data-design-text-token="title-md">WelcomeXYZ2026</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <button type="button" id="copy-wifi-password" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm w-full rounded-lg bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-accent hover:text-on-accent active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">content_copy</span>
+          <span id="copy-wifi-label" data-design-text-token="label-lg">Copy Password</span>
+        </button>
+
+        <a href="WIFI:T:WPA;S:XYZ_Hotel_Guest;P:WelcomeXYZ2026;;" id="connect-wifi-link" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full rounded-lg bg-surface-container border border-outline-variant text-on-surface px-gutter-lg py-gutter-md font-label text-label-lg transition-all duration-state-change ease-state-change hover:border-accent active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <span class="material-symbols-outlined text-title-lg text-accent-deep" aria-hidden="true">wifi</span>
+          <span data-design-text-token="label-lg">Connect to Wi-Fi</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var trigger = document.getElementById('wifi-trigger');
+      var modal = document.getElementById('wifi-modal');
+      var closeBtn = document.getElementById('wifi-close');
+      var copyBtn = document.getElementById('copy-wifi-password');
+      var copyLabel = document.getElementById('copy-wifi-label');
+      var passwordEl = document.getElementById('wifi-password');
+
+      if (!trigger || !modal) return;
+
+      function openModal() {
+        modal.classList.remove('hidden');
+        if (closeBtn) closeBtn.focus();
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        trigger.focus();
+      }
+
+      trigger.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+
+      modal.addEventListener('click', function (event) {
+        if (event.target === modal) closeModal();
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+
+      if (copyBtn && copyLabel && passwordEl) {
+        copyBtn.addEventListener('click', function () {
+          var text = passwordEl.textContent.trim();
+          var done = function () {
+            copyLabel.textContent = 'Password Copied';
+            setTimeout(function () {
+              copyLabel.textContent = 'Copy Password';
+            }, 2000);
+          };
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done).catch(done);
+          } else {
+            var temp = document.createElement('textarea');
+            temp.value = text;
+            temp.setAttribute('readonly', '');
+            temp.style.position = 'absolute';
+            temp.style.left = '-9999px';
+            document.body.appendChild(temp);
+            temp.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(temp);
+            done();
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "XYZ Hotel — Guest Welcome",
+  "description": "Digital guest concierge for XYZ Hotel offering instant reception messaging, front desk calling, in-room dining ordering, and complimentary Wi-Fi access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
